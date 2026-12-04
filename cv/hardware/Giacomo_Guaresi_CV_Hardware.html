@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Giacomo Guaresi — CV progettista elettronico</title>
+<!--
+  CV per ruoli di progettazione elettronica hardware (es. Hardware Design Engineer, FISA, Lainate).
+  Deriva da Giacomo_Guaresi_CV_Automazione.html e dal portfolio: stessi fatti, messi in ordine per un ruolo hardware.
+  Dal portfolio: oltre 20 schede in produzione, 5 in ogni G1, "dallo schematico al routing", firmware scritto da lui;
+  bilance LoRa di Interlem: hardware e firmware in team.
+  Non inseriti perché non confermati: software ECAD usato, elettronica di potenza, EMC/EMI,
+  saldatura SMD/THT, motori. Cercare "VERIFICA" per le righe ancora da confermare.
+  PDF: python3 tools/cv-generator.py (stampa ogni cv/<ruolo>/*.html nel PDF con lo stesso nome).
+-->
+<style>
+@page { size: A4; margin: 13mm 17mm 12mm 17mm; }
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif;
+    font-size: 10pt;
+    line-height: 1.4;
+    color: #111;
+    background: #fff;
+}
+
+a { color: #111; text-decoration: none; }
+
+h1 { font-size: 22pt; line-height: 1.1; margin: 0; }
+
+.headline { font-size: 11.5pt; font-weight: bold; margin: 1.5mm 0 0 0; }
+
+.contacts { margin: 2mm 0 0 0; color: #333; }
+
+header { border-bottom: 1.5pt solid #111; padding-bottom: 3.5mm; margin-bottom: 4.5mm;
+         display: flex; justify-content: space-between; align-items: flex-end; gap: 6mm; }
+
+.photo { flex: none; width: 26mm; height: 32.3mm; object-fit: cover; }
+
+section { margin-bottom: 4.5mm; }
+
+h2 {
+    font-size: 10.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin: 0 0 2mm 0;
+    padding-bottom: 0.8mm;
+    border-bottom: 0.75pt solid #111;
+    break-after: avoid;
+}
+
+p { margin: 0; }
+
+.job { margin-bottom: 3.2mm; }
+
+.job:last-child { margin-bottom: 0; }
+
+.job h3 { font-size: 10.5pt; margin: 0; break-after: avoid; }
+
+.job .role { font-weight: normal; }
+
+.job .period { color: #333; margin: 0; }
+
+ul { margin: 1mm 0 0 0; padding-left: 4.5mm; }
+
+li { margin-bottom: 0.7mm; break-inside: avoid; }
+
+.plain { list-style: none; padding-left: 0; margin-top: 0; }
+
+.plain li { margin-bottom: 1mm; }
+
+.consent { font-size: 8pt; color: #444; margin-top: 6mm; }
+</style>
+</head>
+<body>
+
+<header>
+ <div>
+  <h1>Giacomo Guaresi</h1>
+  <p class="headline">Progettista elettronico — schede, prototipi e firmware embedded</p>
+  <p class="contacts">Senago (MI) · <a href="tel:+393394090983">+39 339 409 0983</a> · <a href="mailto:guaresi.giacomo@gmail.com">guaresi.giacomo@gmail.com</a><br>
+    <a href="https://www.linkedin.com/in/giacomo-guaresi-b76b0812b">linkedin.com/in/giacomo-guaresi-b76b0812b</a> ·
+    <a href="https://giacomoguaresi.github.io/GiacomoGuaresi">giacomoguaresi.github.io/GiacomoGuaresi</a></p>
+ </div>
+ <img class="photo" src="../photo.jpg" alt="">
+</header>
+
+<section>
+  <h2>Profilo</h2>
+  <p>Progettista elettronico con un profilo che unisce hardware e firmware. In una startup che produce
+    stampanti 3D industriali ho progettato oltre 20 schede elettroniche andate in produzione, dallo schema
+    elettrico al layout PCB, e ne ho scritto il firmware: cinque sono montate in ogni macchina, con oltre
+    100 macchine al lavoro sul campo. Prima, quattro anni nel monitoraggio ambientale per l'industria
+    farmaceutica tra sensori, strumentazione e controllori embedded, sul campo in oltre 20 stabilimenti.</p>
+</section>
+
+<section>
+  <h2>Esperienze</h2>
+
+  <div class="job">
+    <h3>Ginger Additive <span class="role">— Software Engineer, elettronica e software di macchina</span></h3>
+    <p class="period">2024 — oggi · Startup che produce stampanti 3D industriali a pellet</p>
+    <ul>
+      <li>Ho progettato oltre 20 schede elettroniche andate in produzione per la stampante industriale G1,
+        cinque in ogni macchina: definizione del circuito, scelta dei componenti, schema elettrico, layout
+        PCB, distinta componenti (BOM) e file per la produzione.</li>
+      <li>Ho scritto il firmware delle schede in C/C++ e lo stack di controllo della macchina, basato su
+        Klipper, su un'immagine Linux dedicata con kernel su misura.</li>
+      <li>Ho seguito la macchina dai primi prototipi alla produzione in serie, oltre 100 macchine sul
+        campo: prototipazione, messa a punto e diagnosi dei guasti con lo schema alla mano e la
+        strumentazione di laboratorio, tra hardware e firmware.</li>
+      <!-- VERIFICA: "quadri e sensori delle stampanti" viene da Giacomo_Guaresi_CV_Automazione.html, dove era già da confermare. -->
+      <li>Lavoro a stretto contatto con progettazione meccanica, produzione e assistenza: cablaggio dei
+        quadri elettrici e montaggio dei sensori delle stampanti, tavole di cablaggio per la produzione,
+        supporto tecnico sulle macchine dei clienti.</li>
+      <li>Ho anche sviluppato i gestionali interni di produzione, magazzino e assistenza clienti, e
+        gestisco l'infrastruttura di rete e server dell'azienda.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Intré <span class="role">— Full Stack Developer (consulenza)</span></h3>
+    <p class="period">2023 — 2024</p>
+    <ul>
+      <li>Sviluppo software per un grande cliente industriale, in un team internazionale, interamente in
+        inglese.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>AM Instruments <span class="role">— Software Developer, monitoraggio industriale e R&amp;S</span></h3>
+    <p class="period">2019 — 2023 · Limbiate (MB) · Monitoraggio ambientale per l'industria farmaceutica</p>
+    <ul>
+      <li>R&amp;S: software del controllore di bordo di un sistema di sterilizzazione a perossido di
+        idrogeno (C++ su ARM, Linux embedded, CAN bus).</li>
+      <li>Collegamento di strumentazione e macchinari ai sistemi di supervisione (SCADA iFIX e Movicon)
+        via Modbus, OPC-UA, Profinet ed EtherCAT, su impianti con centinaia di sensori.</li>
+      <!-- VERIFICA: "quadri dei sistemi di monitoraggio presso i clienti" viene da Giacomo_Guaresi_CV_Automazione.html, dove era già da confermare. -->
+      <li>Interventi sul campo in oltre 20 stabilimenti farmaceutici in tutta Italia: installazione,
+        manutenzione e assistenza di sistemi di monitoraggio per camere bianche; cablaggio dei quadri,
+        montaggio e sostituzione di sensori e sonde.</li>
+      <li>Lavoro in ambiente regolamentato, sotto GMP e ISO 9001, con documentazione di ogni anomalia.</li>
+      <li>Analisi dei dati di processo: manutenzione predittiva e soglie di allarme adattive, in uso
+        presso i clienti.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Interlem <span class="role">— Full Stack Developer</span></h3>
+    <p class="period">2018 — 2019</p>
+    <ul>
+      <li>Bilance smart per bombole di gas con trasmissione LoRa: hardware e firmware sviluppati in team,
+        più il portale web di gestione della flotta.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Competenze tecniche</h2>
+  <ul class="plain">
+    <!-- VERIFICA: aggiungere il software ECAD usato (Altium, KiCad, ...): è la prima domanda di preselezione. -->
+    <li><b>Progettazione elettronica:</b> elettronica analogica e digitale, schemi elettrici e layout
+      PCB, scelta e dimensionamento dei componenti, BOM e file di produzione, prototipazione e
+      debug.</li>
+    <li><b>Firmware embedded:</b> C / C++ su microcontrollori STM32 ed ESP32, ARM e Linux embedded,
+      Klipper; bus e protocolli CAN, Modbus, LoRa, MQTT.</li>
+    <li><b>Strumenti di laboratorio:</b> oscilloscopio, multimetro, pinza amperometrica, termocamera,
+      datalogger.</li>
+    <li><b>Impianti e automazione:</b> lettura di schemi elettrici, cablaggio di quadri, sensori e sonde,
+      SCADA, PLC Siemens S7 (diagnostica e piccole modifiche), Profinet, EtherCAT, OPC-UA.</li>
+    <li><b>Software:</b> Python per test e raccolta dati, C# / .NET, applicazioni web e gestionali.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Progetti</h2>
+  <p><b>WireSheet</b> — applicazione desktop (Python, Qt) che trasforma un elenco di cavi in tavole di
+    cablaggio A3 con connettori reali, colori dei fili IEC 60757 e wire list; la uso per i cablaggi dei
+    quadri al lavoro. github.com/GiacomoGuaresi/WireSheet</p>
+</section>
+
+<section>
+  <h2>Formazione</h2>
+  <p>Diploma di Perito Informatico — ITIS Hensemberger, Monza, 2018</p>
+  <p>Formazione generale dei lavoratori sulla sicurezza (D.Lgs. 81/08), 2026</p>
+</section>
+
+<section>
+  <h2>Lingue</h2>
+  <p>Italiano madrelingua · Inglese C1, lingua di lavoro quotidiana in team internazionali</p>
+</section>
+
+<section>
+  <h2>Altre informazioni</h2>
+  <p>Automunito.</p>
+</section>
+
+<p class="consent">Autorizzo il trattamento dei miei dati personali ai sensi del Regolamento UE 2016/679 (GDPR)
+  e del D.Lgs. 196/2003.</p>
+
+</body>
+</html>

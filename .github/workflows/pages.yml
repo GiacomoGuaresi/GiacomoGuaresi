@@ -31,7 +31,8 @@ jobs:
           mkdir -p _site/cv
           cp index.html _site/
           cp -r css js fonts img _site/
-          cp cv/*.pdf _site/cv/
+          # Only the full-stack CV is public; the per-role CVs in cv/<role>/ stay in the repo.
+          cp cv/full-stack/*.pdf _site/cv/
           # GitHub Pages runs Jekyll on anything without this marker.
           touch _site/.nojekyll
 

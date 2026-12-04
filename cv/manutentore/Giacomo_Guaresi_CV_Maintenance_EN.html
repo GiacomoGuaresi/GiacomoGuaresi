@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Giacomo Guaresi — Maintenance technician CV</title>
+<!--
+  Traduzione inglese di Giacomo_Guaresi_CV_Manutentore.html. La fonte è la versione italiana:
+  ogni modifica va fatta prima lì e poi riportata qui. I punti da verificare
+  sono elencati in cima a Giacomo_Guaresi_CV_Manutentore.html.
+-->
+<style>
+@page { size: A4; margin: 13mm 17mm 12mm 17mm; }
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif;
+    font-size: 10pt;
+    line-height: 1.4;
+    color: #111;
+    background: #fff;
+}
+
+a { color: #111; text-decoration: none; }
+
+h1 { font-size: 22pt; line-height: 1.1; margin: 0; }
+
+.headline { font-size: 11.5pt; font-weight: bold; margin: 1.5mm 0 0 0; }
+
+.contacts { margin: 2mm 0 0 0; color: #333; }
+
+header { border-bottom: 1.5pt solid #111; padding-bottom: 3.5mm; margin-bottom: 4.5mm;
+         display: flex; justify-content: space-between; align-items: flex-end; gap: 6mm; }
+
+.photo { flex: none; width: 26mm; height: 32.3mm; object-fit: cover; }
+
+section { margin-bottom: 4.5mm; }
+
+h2 {
+    font-size: 10.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin: 0 0 2mm 0;
+    padding-bottom: 0.8mm;
+    border-bottom: 0.75pt solid #111;
+    break-after: avoid;
+}
+
+p { margin: 0; }
+
+.job { margin-bottom: 3.2mm; }
+
+.job:last-child { margin-bottom: 0; }
+
+.job h3 { font-size: 10.5pt; margin: 0; break-after: avoid; }
+
+.job .role { font-weight: normal; }
+
+.job .period { color: #333; margin: 0; }
+
+ul { margin: 1mm 0 0 0; padding-left: 4.5mm; }
+
+li { margin-bottom: 0.7mm; break-inside: avoid; }
+
+.plain { list-style: none; padding-left: 0; margin-top: 0; }
+
+.plain li { margin-bottom: 1mm; }
+
+.consent { font-size: 8pt; color: #444; margin-top: 6mm; }
+</style>
+</head>
+<body>
+
+<header>
+ <div>
+  <h1>Giacomo Guaresi</h1>
+  <p class="headline">Electronics and software technician — plant maintenance and automation</p>
+  <p class="contacts">Senago (MI), Italy · <a href="tel:+393394090983">+39 339 409 0983</a> · <a href="mailto:guaresi.giacomo@gmail.com">guaresi.giacomo@gmail.com</a><br>
+    <a href="https://www.linkedin.com/in/giacomo-guaresi-b76b0812b">linkedin.com/in/giacomo-guaresi-b76b0812b</a></p>
+ </div>
+ <img class="photo" src="../photo.jpg" alt="">
+</header>
+
+<section>
+  <h2>Profile</h2>
+  <p>Technician with eight years of experience across electronics, systems and industrial software. Almost
+    four years in the pharmaceutical sector, on site in more than 20 plants across Italy, working on
+    cleanroom environmental monitoring and plant supervision systems under GMP. Today I look after the
+    electronics and machine software of an industrial 3D printer. I am looking for a plant maintenance
+    role and I am available for shift work, including nights.</p>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="job">
+    <h3>Ginger Additive <span class="role">— Software Engineer</span></h3>
+    <p class="period">2024 — present · Startup building industrial 3D printers</p>
+    <ul>
+      <li>Designed more than 20 circuit boards that went into production (5 in every machine);
+        fault-finding with the schematic in hand, across hardware and software.</li>
+      <li>Wiring of the printers' electrical cabinets and fitting of their sensors, soldering and rework
+        of the boards; I also take care of electrical work inside the company.</li>
+      <li>I look after the machine software of the G1 industrial 3D printer, with more than 100 machines
+        in the field: control stack and dedicated Linux images.</li>
+      <li>I run the company's systems (Linux servers, domains and certificates) and its internal
+        production, warehouse and customer support software.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Intré <span class="role">— Full Stack Developer (consulting)</span></h3>
+    <p class="period">2023 — 2024</p>
+    <ul>
+      <li>Software development for a large industrial client, in an international team working entirely
+        in English.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>AM Instruments <span class="role">— Software Developer, industrial monitoring and R&amp;D</span></h3>
+    <p class="period">2019 — 2023 · Limbiate (MB), Italy · Environmental monitoring for the pharmaceutical industry</p>
+    <ul>
+      <li>On-site work in more than 20 pharmaceutical plants across Italy, with trips of up to two weeks:
+        installation, maintenance and support of cleanroom environmental monitoring systems (airborne
+        particle counting, humidity) and their operator panels (HMI).</li>
+      <li>At customer sites: wiring of the monitoring systems' cabinets, fitting and replacement of
+        sensors and probes, minor work on the particle counters' vacuum lines (pumps, tubing) with
+        vacuum measurement; board repair by soldering and rework.</li>
+      <li>Programming of supervision systems (SCADA: iFIX and Movicon) and their connection to equipment
+        and instrumentation over Modbus, OPC-UA, Profinet and EtherCAT, on plants with hundreds of
+        sensors.</li>
+      <li>Siemens S7-1200 and S7-1500 PLCs with TIA Portal: minor on-site changes to existing programs,
+        diagnostics and commissioning.</li>
+      <li>Work in a regulated environment, under GMP and ISO 9001: every anomaly is a deviation to be
+        documented.</li>
+      <li>Process data (historians approaching a terabyte): yearly data extraction cut from a day to
+        about an hour; predictive maintenance and adaptive alarm thresholds, in use at customer sites.</li>
+      <li>Hydrogen peroxide sterilisation system: software of the on-board controller (C++, CAN bus).</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Interlem <span class="role">— Full Stack Developer</span></h3>
+    <p class="period">2018 — 2019 · On site at client companies</p>
+    <ul>
+      <li>Management portal for connected gas cylinders (LoRa smart scales); maintenance of an existing
+        business application.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Technical skills</h2>
+  <ul class="plain">
+    <li><b>Electronics and plant:</b> electrical cabinet wiring, fitting and replacement of sensors and
+      probes, vacuum lines, reading electrical schematics, fault-finding, board soldering and rework,
+      circuit board (PCB) design, ESP32 and STM32 microcontrollers.</li>
+    <li><b>Measuring instruments:</b> multimeter, clamp meter, oscilloscope, particle counter,
+      thermo-hygrometer, anemometer, data logger, thermal camera.</li>
+    <li><b>Automation and supervision:</b> Siemens S7-1200 and S7-1500 PLCs (TIA Portal), SCADA (iFIX,
+      Movicon), HMI, fieldbus protocols Modbus, OPC-UA, Profinet, EtherCAT, CAN bus, MQTT.</li>
+    <li><b>Regulated environments:</b> GMP, ISO 9001, cleanrooms, environmental monitoring, hydrogen
+      peroxide sterilisation.</li>
+    <li><b>Systems and networks:</b> Linux servers, embedded Linux, Docker, databases (PostgreSQL,
+      process historians), domains and TLS certificates.</li>
+    <li><b>Software:</b> Python and scripting to automate checks and data collection; C / C++ on
+      embedded systems; development of web and business applications.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education and training</h2>
+  <p>Perito Informatico (technical diploma in computer science) — ITIS Hensemberger, Monza, 2018</p>
+  <p>General workplace health and safety training for workers (Italian D.Lgs. 81/08), 2026</p>
+</section>
+
+<section>
+  <h2>Languages</h2>
+  <p>Italian (native) · English (C1), daily working language in international teams</p>
+</section>
+
+<section>
+  <h2>Availability</h2>
+  <p>Shift work, including nights. Own car.</p>
+</section>
+
+<p class="consent">I authorise the processing of my personal data pursuant to EU Regulation 2016/679 (GDPR)
+  and Italian Legislative Decree 196/2003.</p>
+
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Giacomo Guaresi — CV firmwarista ed elettronico</title>
+<!--
+  CV per ruoli di sviluppo firmware embedded ed elettronica (es. Firmware Engineer, Embedded Software
+  Engineer, Progettista elettronico/firmwarista).
+  Deriva da Giacomo_Guaresi_CV_Hardware.html e dal portfolio: stessi fatti, messi in ordine per un ruolo
+  dove il firmware viene prima e l'elettronica subito dopo.
+  Dal portfolio: oltre 20 schede in produzione, 5 in ogni G1, firmware scritto da lui; stack Klipper su
+  Linux custom con kernel dedicato; controllore di sterilizzazione in C++ su ARM Linux embedded e CAN;
+  bilance LoRa di Interlem (hardware e firmware in team); PR integrate in Kalico, MainsailOS, KlipperScreen.
+  Non inseriti perché non confermati: RTOS usati, bootloader/OTA, periferiche precise (SPI, I2C, UART),
+  debugger (ST-Link, J-Tag), toolchain (PlatformIO, STM32Cube, ESP-IDF), software ECAD.
+  Cercare "VERIFICA" per le righe ancora da confermare.
+  PDF: python3 tools/cv-generator.py --role firmware
+-->
+<style>
+@page { size: A4; margin: 13mm 17mm 12mm 17mm; }
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif;
+    font-size: 10pt;
+    line-height: 1.4;
+    color: #111;
+    background: #fff;
+}
+
+a { color: #111; text-decoration: none; }
+
+h1 { font-size: 22pt; line-height: 1.1; margin: 0; }
+
+.headline { font-size: 11.5pt; font-weight: bold; margin: 1.5mm 0 0 0; }
+
+.contacts { margin: 2mm 0 0 0; color: #333; }
+
+header { border-bottom: 1.5pt solid #111; padding-bottom: 3.5mm; margin-bottom: 4.5mm;
+         display: flex; justify-content: space-between; align-items: flex-end; gap: 6mm; }
+
+.photo { flex: none; width: 26mm; height: 32.3mm; object-fit: cover; }
+
+section { margin-bottom: 4.5mm; }
+
+h2 {
+    font-size: 10.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin: 0 0 2mm 0;
+    padding-bottom: 0.8mm;
+    border-bottom: 0.75pt solid #111;
+    break-after: avoid;
+}
+
+p { margin: 0; }
+
+.job { margin-bottom: 3.2mm; }
+
+.job:last-child { margin-bottom: 0; }
+
+.job h3 { font-size: 10.5pt; margin: 0; break-after: avoid; }
+
+.job .role { font-weight: normal; }
+
+.job .period { color: #333; margin: 0; }
+
+ul { margin: 1mm 0 0 0; padding-left: 4.5mm; }
+
+li { margin-bottom: 0.7mm; break-inside: avoid; }
+
+.plain { list-style: none; padding-left: 0; margin-top: 0; }
+
+.plain li { margin-bottom: 1mm; }
+
+.consent { font-size: 8pt; color: #444; margin-top: 6mm; }
+</style>
+</head>
+<body>
+
+<header>
+ <div>
+  <h1>Giacomo Guaresi</h1>
+  <p class="headline">Firmwarista ed elettronico — firmware, schede e Linux embedded</p>
+  <p class="contacts">Senago (MI) · <a href="tel:+393394090983">+39 339 409 0983</a> · <a href="mailto:guaresi.giacomo@gmail.com">guaresi.giacomo@gmail.com</a><br>
+    <a href="https://www.linkedin.com/in/giacomo-guaresi-b76b0812b">linkedin.com/in/giacomo-guaresi-b76b0812b</a> ·
+    <a href="https://github.com/GiacomoGuaresi">github.com/GiacomoGuaresi</a> ·
+    <a href="https://giacomoguaresi.github.io/GiacomoGuaresi">giacomoguaresi.github.io/GiacomoGuaresi</a></p>
+ </div>
+ <img class="photo" src="../photo.jpg" alt="">
+</header>
+
+<section>
+  <h2>Profilo</h2>
+  <p>Sviluppatore firmware ed elettronico con otto anni di esperienza tra embedded, hardware e software.
+    In una startup che produce stampanti 3D industriali ho scritto il firmware in C/C++ di oltre 20 schede
+    che ho progettato io stesso, dallo schema elettrico al layout PCB, e lo stack di controllo della
+    macchina su Linux embedded con kernel su misura: cinque schede in ogni macchina, oltre 100 macchine al
+    lavoro sul campo. Prima, quattro anni nel monitoraggio ambientale per l'industria farmaceutica, tra
+    controllori embedded su ARM, CAN bus, strumentazione e protocolli di campo. Contribuisco a progetti
+    open source di controllo macchina (Kalico, MainsailOS, KlipperScreen, OrcaSlicer).</p>
+</section>
+
+<section>
+  <h2>Esperienze</h2>
+
+  <div class="job">
+    <h3>Ginger Additive <span class="role">— Software Engineer, firmware ed elettronica di macchina</span></h3>
+    <p class="period">2024 — oggi · Startup che produce stampanti 3D industriali a pellet</p>
+    <ul>
+      <li>Ho scritto il firmware in C/C++ delle schede della stampante industriale G1: controllo di motori,
+        riscaldatori e sensori, comunicazione con il controllore principale, dai primi prototipi alla
+        produzione in serie.</li>
+      <li>Ho realizzato lo stack di controllo della macchina basato su Klipper: immagine Linux dedicata
+        con kernel su misura, integrazione delle schede, configurazione e messa a punto.</li>
+      <li>Ho progettato le oltre 20 schede elettroniche su cui gira quel firmware, cinque in ogni
+        macchina: definizione del circuito, scelta dei componenti, schema elettrico, layout PCB, distinta
+        componenti (BOM) e file per la produzione.</li>
+      <li>Bring-up e diagnosi dei guasti con lo schema alla mano e la strumentazione di laboratorio, tra
+        hardware e firmware; supporto tecnico sulle macchine dei clienti, oltre 100 sul campo.</li>
+      <li>Contributi upstream integrati dai maintainer: Kalico (fork di Klipper), MainsailOS, KlipperScreen
+        e 8 pull request in OrcaSlicer (C++).</li>
+      <!-- VERIFICA: "quadri e sensori delle stampanti" viene da Giacomo_Guaresi_CV_Automazione.html, dove era già da confermare. -->
+      <li>Lavoro a stretto contatto con progettazione meccanica, produzione e assistenza: cablaggio dei
+        quadri elettrici, montaggio dei sensori e tavole di cablaggio per la produzione.</li>
+      <li>Ho anche sviluppato i gestionali interni dell'azienda e ne gestisco l'infrastruttura di rete e
+        server.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Intré <span class="role">— Full Stack Developer (consulenza)</span></h3>
+    <p class="period">2023 — 2024</p>
+    <ul>
+      <li>Sviluppo software per un grande cliente industriale, in un team internazionale, interamente in
+        inglese.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>AM Instruments <span class="role">— Software Developer, monitoraggio industriale e R&amp;S</span></h3>
+    <p class="period">2019 — 2023 · Limbiate (MB) · Monitoraggio ambientale per l'industria farmaceutica</p>
+    <ul>
+      <li>R&amp;S: software del controllore di bordo di un sistema di sterilizzazione a perossido di
+        idrogeno, in C++ su ARM con Linux embedded e CAN bus verso i moduli di campo; portale web .NET,
+        app iOS e Android e tooling Python dello stesso sistema.</li>
+      <li>Collegamento di strumentazione e macchinari ai sistemi di supervisione (SCADA iFIX e Movicon)
+        via Modbus, OPC-UA, Profinet ed EtherCAT, su impianti con centinaia di sensori.</li>
+      <!-- VERIFICA: "quadri dei sistemi di monitoraggio presso i clienti" viene da Giacomo_Guaresi_CV_Automazione.html, dove era già da confermare. -->
+      <li>Interventi sul campo in oltre 20 stabilimenti farmaceutici in tutta Italia: installazione,
+        manutenzione e assistenza di sistemi di monitoraggio per camere bianche; cablaggio dei quadri,
+        montaggio e sostituzione di sensori e sonde.</li>
+      <li>Lavoro in ambiente regolamentato, sotto GMP e ISO 9001, con documentazione di ogni anomalia.</li>
+      <li>Analisi dei dati di processo: manutenzione predittiva e soglie di allarme adattive, in uso
+        presso i clienti.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Interlem <span class="role">— Full Stack Developer</span></h3>
+    <p class="period">2018 — 2019</p>
+    <ul>
+      <li>Bilance smart per bombole di gas con trasmissione LoRa: hardware e firmware sviluppati in team,
+        più il portale web di gestione della flotta.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Competenze tecniche</h2>
+  <ul class="plain">
+    <!-- VERIFICA: aggiungere RTOS, toolchain (STM32Cube, ESP-IDF, PlatformIO, ...) e debugger usati. -->
+    <li><b>Firmware embedded:</b> C / C++ su microcontrollori STM32 ed ESP32, bring-up di schede,
+      driver per motori, riscaldatori e sensori, firmware Klipper e Kalico, debug con oscilloscopio e
+      analizzatore alla mano.</li>
+    <li><b>Linux embedded:</b> immagini Linux dedicate e kernel su misura per il controllo macchina,
+      C++ su ARM, Python per servizi di bordo, test e raccolta dati.</li>
+    <li><b>Bus e protocolli:</b> CAN bus, Modbus, LoRa, MQTT, OPC-UA, Profinet, EtherCAT.</li>
+    <!-- VERIFICA: aggiungere il software ECAD usato (Altium, KiCad, ...). -->
+    <li><b>Progettazione elettronica:</b> elettronica analogica e digitale, schemi elettrici e layout
+      PCB, scelta e dimensionamento dei componenti, BOM e file di produzione, prototipazione e
+      debug.</li>
+    <li><b>Strumenti di laboratorio:</b> oscilloscopio, multimetro, pinza amperometrica, termocamera,
+      datalogger.</li>
+    <li><b>Impianti e automazione:</b> lettura di schemi elettrici, cablaggio di quadri, sensori e sonde,
+      SCADA, PLC Siemens S7 (diagnostica e piccole modifiche).</li>
+    <li><b>Software e strumenti:</b> Git, GitHub Actions, Docker, C# / .NET, applicazioni web e
+      gestionali.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Progetti e open source</h2>
+  <p><b>Kalico, MainsailOS, KlipperScreen, OrcaSlicer</b> — contributi integrati dai maintainer per
+    funzionalità che servivano alla G1 e non c'erano ancora: 8 pull request in OrcaSlicer (C++), una ciascuno
+    negli altri tre. github.com/GiacomoGuaresi</p>
+  <p><b>WireSheet</b> — applicazione desktop (Python, Qt) che trasforma un elenco di cavi in tavole di
+    cablaggio A3 con connettori reali, colori dei fili IEC 60757 e wire list; la uso per i cablaggi dei
+    quadri al lavoro. github.com/GiacomoGuaresi/WireSheet</p>
+</section>
+
+<section>
+  <h2>Formazione</h2>
+  <p>Diploma di Perito Informatico — ITIS Hensemberger, Monza, 2018</p>
+  <p>Formazione generale dei lavoratori sulla sicurezza (D.Lgs. 81/08), 2026</p>
+</section>
+
+<section>
+  <h2>Lingue</h2>
+  <p>Italiano madrelingua · Inglese C1, lingua di lavoro quotidiana in team internazionali</p>
+</section>
+
+<section>
+  <h2>Altre informazioni</h2>
+  <p>Automunito.</p>
+</section>
+
+<p class="consent">Autorizzo il trattamento dei miei dati personali ai sensi del Regolamento UE 2016/679 (GDPR)
+  e del D.Lgs. 196/2003.</p>
+
+</body>
+</html>
